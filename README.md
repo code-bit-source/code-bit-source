@@ -43,7 +43,7 @@ Become an SDE / Full Stack Engineer while building impactful SaaS and AI product
 
 ### 🚀 Live Portfolio
 
-https://amrit-in.vercel.app
+https://amrit-studio.is-great.net/
 
 ---
 
